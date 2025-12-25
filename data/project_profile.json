@@ -1,0 +1,17 @@
+{
+  "name": "Food Delivery App",
+  "budget_inr_per_month": 50000,
+  "description": "Food delivery app for 10,000 users",
+  "tech_stack": [
+    "Node.js",
+    "PostgreSQL",
+    "Object Storage",
+    "Monitoring",
+    "Analytics"
+  ],
+  "non_functional_requirements": [
+    "Scalability",
+    "Cost Efficiency",
+    "Uptime Monitoring"
+  ]
+}

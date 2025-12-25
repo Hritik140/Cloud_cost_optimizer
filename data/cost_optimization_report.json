@@ -1,0 +1,46 @@
+{
+  "project_name": "Food Delivery App",
+  "analysis": {
+    "total_monthly_cost": 26150.0,
+    "budget": 50000.0,
+    "budget_variance": -23850.0,
+    "is_over_budget": false,
+    "service_costs": {
+      "Compute": 3900.0,
+      "Storage": 14000.0,
+      "Database": 6000.0,
+      "Network": 2250.0
+    },
+    "high_cost_services": {
+      "Storage": 14000.0,
+      "Database": 6000.0,
+      "Compute": 3900.0
+    }
+  },
+  "recommendations": [
+    {
+      "title": "Optimize Storage Usage",
+      "current_cost": 14000.0,
+      "potential_savings": 0,
+      "free_open_source_alternatives": []
+    },
+    {
+      "title": "Migrate Database to a Cost-Effective Solution",
+      "current_cost": 6000.0,
+      "potential_savings": 0,
+      "free_open_source_alternatives": []
+    },
+    {
+      "title": "Rightsize Compute Instances",
+      "current_cost": 3900.0,
+      "potential_savings": 0,
+      "free_open_source_alternatives": []
+    }
+  ],
+  "summary": {
+    "billing_records": 14,
+    "total_potential_savings": 0.0,
+    "savings_percentage": 0.0,
+    "recommendations_count": 3
+  }
+}

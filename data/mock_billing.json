@@ -1,0 +1,156 @@
+[
+  {
+    "month": "2022-01",
+    "service": "Compute",
+    "resource_id": "i-0123456789abcdef0",
+    "region": "us-west-2",
+    "usage_type": "CPU",
+    "usage_quantity": 10.5,
+    "unit": "hours",
+    "cost_inr": 1500.0,
+    "desc": "Compute usage in us-west-2 region"
+  },
+  {
+    "month": "2022-02",
+    "service": "Storage",
+    "resource_id": "s-0123456789abcdef0",
+    "region": "eu-central-1",
+    "usage_type": "Storage",
+    "usage_quantity": 1000.0,
+    "unit": "GB",
+    "cost_inr": 5000.0,
+    "desc": "Storage usage in eu-central-1 region"
+  },
+  {
+    "month": "2022-03",
+    "service": "Database",
+    "resource_id": "db-0123456789abcdef0",
+    "region": "ap-southeast-1",
+    "usage_type": "Reads",
+    "usage_quantity": 100000.0,
+    "unit": "operations",
+    "cost_inr": 2000.0,
+    "desc": "Database reads in ap-southeast-1 region"
+  },
+  {
+    "month": "2022-04",
+    "service": "Network",
+    "resource_id": "n-0123456789abcdef0",
+    "region": "ca-central-1",
+    "usage_type": "Data Transfer",
+    "usage_quantity": 1000.0,
+    "unit": "GB",
+    "cost_inr": 1000.0,
+    "desc": "Network data transfer in ca-central-1 region"
+  },
+  {
+    "month": "2022-05",
+    "service": "Compute",
+    "resource_id": "i-0123456789abcdef1",
+    "region": "us-west-2",
+    "usage_type": "Memory",
+    "usage_quantity": 20.0,
+    "unit": "GB",
+    "cost_inr": 800.0,
+    "desc": "Compute memory usage in us-west-2 region"
+  },
+  {
+    "month": "2022-06",
+    "service": "Storage",
+    "resource_id": "s-0123456789abcdef1",
+    "region": "eu-central-1",
+    "usage_type": "Storage",
+    "usage_quantity": 500.0,
+    "unit": "GB",
+    "cost_inr": 2000.0,
+    "desc": "Storage usage in eu-central-1 region"
+  },
+  {
+    "month": "2022-07",
+    "service": "Database",
+    "resource_id": "db-0123456789abcdef1",
+    "region": "ap-southeast-1",
+    "usage_type": "Writes",
+    "usage_quantity": 50000.0,
+    "unit": "operations",
+    "cost_inr": 1500.0,
+    "desc": "Database writes in ap-southeast-1 region"
+  },
+  {
+    "month": "2022-08",
+    "service": "Network",
+    "resource_id": "n-0123456789abcdef1",
+    "region": "ca-central-1",
+    "usage_type": "Data Transfer",
+    "usage_quantity": 500.0,
+    "unit": "GB",
+    "cost_inr": 500.0,
+    "desc": "Network data transfer in ca-central-1 region"
+  },
+  {
+    "month": "2022-09",
+    "service": "Compute",
+    "resource_id": "i-0123456789abcdef2",
+    "region": "us-west-2",
+    "usage_type": "CPU",
+    "usage_quantity": 15.0,
+    "unit": "hours",
+    "cost_inr": 600.0,
+    "desc": "Compute usage in us-west-2 region"
+  },
+  {
+    "month": "2022-10",
+    "service": "Storage",
+    "resource_id": "s-0123456789abcdef2",
+    "region": "eu-central-1",
+    "usage_type": "Storage",
+    "usage_quantity": 750.0,
+    "unit": "GB",
+    "cost_inr": 3000.0,
+    "desc": "Storage usage in eu-central-1 region"
+  },
+  {
+    "month": "2022-11",
+    "service": "Database",
+    "resource_id": "db-0123456789abcdef2",
+    "region": "ap-southeast-1",
+    "usage_type": "Reads",
+    "usage_quantity": 75000.0,
+    "unit": "operations",
+    "cost_inr": 2500.0,
+    "desc": "Database reads in ap-southeast-1 region"
+  },
+  {
+    "month": "2022-12",
+    "service": "Network",
+    "resource_id": "n-0123456789abcdef2",
+    "region": "ca-central-1",
+    "usage_type": "Data Transfer",
+    "usage_quantity": 750.0,
+    "unit": "GB",
+    "cost_inr": 750.0,
+    "desc": "Network data transfer in ca-central-1 region"
+  },
+  {
+    "month": "2023-01",
+    "service": "Compute",
+    "resource_id": "i-0123456789abcdef3",
+    "region": "us-west-2",
+    "usage_type": "Memory",
+    "usage_quantity": 25.0,
+    "unit": "GB",
+    "cost_inr": 1000.0,
+    "desc": "Compute memory usage in us-west-2 region"
+  },
+  {
+    "month": "2023-02",
+    "service": "Storage",
+    "resource_id": "s-0123456789abcdef3",
+    "region": "eu-central-1",
+    "usage_type": "Storage",
+    "usage_quantity": 1000.0,
+    "unit": "GB",
+    "cost_inr": 4000.0,
+    "desc": "Storage usage in eu-central-1 region"
+  }
+]
